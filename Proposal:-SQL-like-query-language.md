@@ -22,6 +22,7 @@ For kubectl powerusers, this constructs are very handy. But finding the appropri
  
 Kube-shell as wrapper around kubectl can ease some of these inconveniences. This proposal below query construct in kube-shell.
 
+``` sql
 ls <resource-name> select (property1, property2, property3) where (propery1=value1 and property2=value2) sortby property3
-
+```
 <a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
