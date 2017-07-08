@@ -1,4 +1,4 @@
 SQL like query language
 
 
-[gif](http://i.imgur.com/xIGdUqa.gif)
+<a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
