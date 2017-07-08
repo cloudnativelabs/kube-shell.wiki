@@ -1,4 +1,21 @@
-SQL like query language
 
+Kubectl has very powerful constructs to query resources. You could use [jsonpath](https://kubernetes.io/docs/user-guide/jsonpath/) to form rich queries as detailed in this [blog](https://coreos.com/blog/kubectl-unix-pipes). For e.g you can sort pods in all namespaces by creation timestamp and retrieve just name, timestamp with below query.
 
+``` sh
+kubectl get pods --all-namespaces --sort-by='.metadata.creationTimestamp' -o jsonpath='{range .items[*]}{.metadata.name}, {.metadata.creationTimestamp}{"\n"}{end}'
+```
+
+You could also use ` -o=custom-columns` option to retireve selected details in print in tabular form.
+```
+± kubectl get pods  -o=custom-columns=NAME:.metadata.name,NAMESPACE:.metadata.namespace
+NAME                            NAMESPACE
+frontend-3823415956-9dkvv       default
+frontend-3823415956-jzjkx       default
+frontend-3823415956-mk4mg       default
+frontend-3823415956-qznrw       default
+frontend-3823415956-r3j5j       default
+redis-master-1068406935-vt23d   default
+redis-slave-2005841000-ckrhv    default
+redis-slave-2005841000-nkx98    default
+```
 <a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
