@@ -25,4 +25,9 @@ Kube-shell as wrapper around kubectl can ease some of these inconveniences. This
 ``` sql
 ls <resource-name> select (property1, property2, property3) where (propery1=value1 and property2=value2) order by property3
 ```
+
+Here is quick showcase of the proposal from the prototype implementation. Kubernetes [swagger.json](https://github.com/kubernetes/kubernetes/blob/master/api/openapi-spec/swagger.json) is used parse the properties for each resource and form the corresponding jsonpath.
+
+A complete `ls` statement is transformed into kubectl command with -o=custom-columns options.
+
 <a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
