@@ -31,3 +31,7 @@ Here is quick showcase of the proposal from the prototype implementation. Kubern
 A complete `ls` statement is transformed into kubectl command with -o=custom-columns options.
 
 <a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
+
+A little variation to SQL select statement is done so that we know first the resource on which we are acting, so that auto-suggestions can be made.
+
+Please leave your feedback or thoughts in the [enhancement](https://github.com/cloudnativelabs/kube-shell/issues/8)
