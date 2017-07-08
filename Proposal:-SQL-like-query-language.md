@@ -18,4 +18,8 @@ redis-master-1068406935-vt23d   default
 redis-slave-2005841000-ckrhv    default
 redis-slave-2005841000-nkx98    default
 ```
+For kubectl powerusers, this constructs are very handy. But finding the appropriate jsonpath for each propertly can get inconvenient and error prone.
+ 
+Kube-shell as wrapper around kubectl can ease some of these inconveniences.
+
 <a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
