@@ -20,6 +20,8 @@ redis-slave-2005841000-nkx98    default
 ```
 For kubectl powerusers, this constructs are very handy. But finding the appropriate jsonpath for each propertly can get inconvenient and error prone.
  
-Kube-shell as wrapper around kubectl can ease some of these inconveniences.
+Kube-shell as wrapper around kubectl can ease some of these inconveniences. This proposal below query construct in kube-shell.
+
+ls <resource-name> select (property1, property2, property3) where (propery1=value1 and property2=value2) sortby property3
 
 <a href="http://imgur.com/xIGdUqa"><img src="http://i.imgur.com/xIGdUqa.gif" title="source: imgur.com" /></a>
